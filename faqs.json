@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is AI?",
+    "answer": "AI means Artificial Intelligence"
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a programming language"
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a subset of AI"
+  }
+]
